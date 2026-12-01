@@ -9,50 +9,56 @@
 
 
 
+## PHP 8.6
+
+- [`8.6.0-fpm-trixie-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.6.0-fpm-trixie-nginx-1.31.10), `latest`
+- [`8.6.0-fpm-alpine3.24-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/alpine3.24/Dockerfile-8.6.0-fpm-alpine3.24-nginx-1.31.10)
+
+
 ## PHP 8.5
 
-- [`8.5.12-fpm-trixie-nginx-1.31.7`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.5.12-fpm-trixie-nginx-1.31.7), `latest`
-- [`8.5.11-fpm-trixie-nginx-1.31.7`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.5.11-fpm-trixie-nginx-1.31.7)
-- [`8.5.10-fpm-trixie-nginx-1.31.7`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.5.10-fpm-trixie-nginx-1.31.7)
-- [`8.5.12-fpm-alpine3.24-nginx-1.31.7`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/alpine3.24/Dockerfile-8.5.12-fpm-alpine3.24-nginx-1.31.7)
-- [`8.5.11-fpm-alpine3.24-nginx-1.31.7`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/alpine3.24/Dockerfile-8.5.11-fpm-alpine3.24-nginx-1.31.7)
-- [`8.5.10-fpm-alpine3.24-nginx-1.31.7`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/alpine3.24/Dockerfile-8.5.10-fpm-alpine3.24-nginx-1.31.7)
+- [`8.5.13-fpm-trixie-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.5.13-fpm-trixie-nginx-1.31.10)
+- [`8.5.12-fpm-trixie-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.5.12-fpm-trixie-nginx-1.31.10)
+- [`8.5.11-fpm-trixie-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.5.11-fpm-trixie-nginx-1.31.10)
+- [`8.5.13-fpm-alpine3.24-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/alpine3.24/Dockerfile-8.5.13-fpm-alpine3.24-nginx-1.31.10)
+- [`8.5.12-fpm-alpine3.24-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/alpine3.24/Dockerfile-8.5.12-fpm-alpine3.24-nginx-1.31.10)
+- [`8.5.11-fpm-alpine3.24-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/alpine3.24/Dockerfile-8.5.11-fpm-alpine3.24-nginx-1.31.10)
 
 
 ## PHP 8.4
 
-- [`8.4.27-fpm-trixie-nginx-1.31.7`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.4.27-fpm-trixie-nginx-1.31.7)
-- [`8.4.26-fpm-trixie-nginx-1.31.7`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.4.26-fpm-trixie-nginx-1.31.7)
-- [`8.4.25-fpm-trixie-nginx-1.31.7`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.4.25-fpm-trixie-nginx-1.31.7)
-- [`8.4.27-fpm-alpine3.24-nginx-1.31.7`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/alpine3.24/Dockerfile-8.4.27-fpm-alpine3.24-nginx-1.31.7)
-- [`8.4.26-fpm-alpine3.24-nginx-1.31.7`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/alpine3.24/Dockerfile-8.4.26-fpm-alpine3.24-nginx-1.31.7)
-- [`8.4.25-fpm-alpine3.24-nginx-1.31.7`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/alpine3.24/Dockerfile-8.4.25-fpm-alpine3.24-nginx-1.31.7)
+- [`8.4.28-fpm-trixie-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.4.28-fpm-trixie-nginx-1.31.10)
+- [`8.4.27-fpm-trixie-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.4.27-fpm-trixie-nginx-1.31.10)
+- [`8.4.26-fpm-trixie-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.4.26-fpm-trixie-nginx-1.31.10)
+- [`8.4.28-fpm-alpine3.24-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/alpine3.24/Dockerfile-8.4.28-fpm-alpine3.24-nginx-1.31.10)
+- [`8.4.27-fpm-alpine3.24-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/alpine3.24/Dockerfile-8.4.27-fpm-alpine3.24-nginx-1.31.10)
+- [`8.4.26-fpm-alpine3.24-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/alpine3.24/Dockerfile-8.4.26-fpm-alpine3.24-nginx-1.31.10)
 
 
 ## PHP 8.3
 
-- [`8.3.36-fpm-trixie-nginx-1.31.7`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.3.36-fpm-trixie-nginx-1.31.7)
-- [`8.3.35-fpm-trixie-nginx-1.31.7`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.3.35-fpm-trixie-nginx-1.31.7)
-- [`8.3.33-fpm-trixie-nginx-1.31.7`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.3.33-fpm-trixie-nginx-1.31.7)
-- [`8.3.36-fpm-alpine3.24-nginx-1.31.7`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/alpine3.24/Dockerfile-8.3.36-fpm-alpine3.24-nginx-1.31.7)
-- [`8.3.35-fpm-alpine3.24-nginx-1.31.7`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/alpine3.24/Dockerfile-8.3.35-fpm-alpine3.24-nginx-1.31.7)
-- [`8.3.33-fpm-alpine3.24-nginx-1.31.7`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/alpine3.24/Dockerfile-8.3.33-fpm-alpine3.24-nginx-1.31.7)
+- [`8.3.37-fpm-trixie-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.3.37-fpm-trixie-nginx-1.31.10)
+- [`8.3.36-fpm-trixie-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.3.36-fpm-trixie-nginx-1.31.10)
+- [`8.3.35-fpm-trixie-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.3.35-fpm-trixie-nginx-1.31.10)
+- [`8.3.37-fpm-alpine3.24-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/alpine3.24/Dockerfile-8.3.37-fpm-alpine3.24-nginx-1.31.10)
+- [`8.3.36-fpm-alpine3.24-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/alpine3.24/Dockerfile-8.3.36-fpm-alpine3.24-nginx-1.31.10)
+- [`8.3.35-fpm-alpine3.24-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/alpine3.24/Dockerfile-8.3.35-fpm-alpine3.24-nginx-1.31.10)
 
 
 ## PHP 8.2
 
-- [`8.2.35-fpm-trixie-nginx-1.31.7`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.2.35-fpm-trixie-nginx-1.31.7)
-- [`8.2.34-fpm-trixie-nginx-1.31.7`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.2.34-fpm-trixie-nginx-1.31.7)
-- [`8.2.33-fpm-trixie-nginx-1.31.7`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.2.33-fpm-trixie-nginx-1.31.7)
-- [`8.2.35-fpm-alpine3.24-nginx-1.31.7`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/alpine3.24/Dockerfile-8.2.35-fpm-alpine3.24-nginx-1.31.7)
-- [`8.2.34-fpm-alpine3.24-nginx-1.31.7`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/alpine3.24/Dockerfile-8.2.34-fpm-alpine3.24-nginx-1.31.7)
-- [`8.2.33-fpm-alpine3.24-nginx-1.31.7`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/alpine3.24/Dockerfile-8.2.33-fpm-alpine3.24-nginx-1.31.7)
+- [`8.2.36-fpm-trixie-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.2.36-fpm-trixie-nginx-1.31.10)
+- [`8.2.35-fpm-trixie-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.2.35-fpm-trixie-nginx-1.31.10)
+- [`8.2.34-fpm-trixie-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.2.34-fpm-trixie-nginx-1.31.10)
+- [`8.2.36-fpm-alpine3.24-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/alpine3.24/Dockerfile-8.2.36-fpm-alpine3.24-nginx-1.31.10)
+- [`8.2.35-fpm-alpine3.24-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/alpine3.24/Dockerfile-8.2.35-fpm-alpine3.24-nginx-1.31.10)
+- [`8.2.34-fpm-alpine3.24-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/alpine3.24/Dockerfile-8.2.34-fpm-alpine3.24-nginx-1.31.10)
 
 
 ## PHP 8.1
 
-- [`8.1.34-fpm-trixie-nginx-1.31.7`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.1.34-fpm-trixie-nginx-1.31.7)
-- [`8.1.33-fpm-trixie-nginx-1.31.7`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.1.33-fpm-trixie-nginx-1.31.7)
+- [`8.1.34-fpm-trixie-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.1.34-fpm-trixie-nginx-1.31.10)
+- [`8.1.33-fpm-trixie-nginx-1.31.10`](https://github.com/dwchiang/nginx-php-fpm/blob/master/Dockerfiles/trixie/Dockerfile-8.1.33-fpm-trixie-nginx-1.31.10)
 
 
 ## PHP 8.0

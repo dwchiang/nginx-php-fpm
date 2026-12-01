@@ -28,7 +28,7 @@ set -e
 
 
 export VERSION_OS=trixie
-export VERSION_NGINX=1.31.7
-export VERSION_PHP=8.5.12
+export VERSION_NGINX=1.31.10
+export VERSION_PHP=8.6.0
 export IS_LATEST=true
 make $BUILD_CMD

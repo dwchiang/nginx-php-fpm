@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## 2026-11-29
+
+- Added Nginx: `1.31.10` (includes the nginx security fix for CVE-2026-132779: with the `ssl_early_data` directive a client might cause excessive CPU usage)
+- Added PHP: `8.6.0` (new minor `8.6`), `8.5.13`, `8.4.28`, `8.3.37`, `8.2.36`
+- Changed: supervisord now runs as PID 1. `docker-entrypoint.sh` ends with `exec supervisord`, so `docker stop` reaches supervisord and nginx and php-fpm shut down gracefully, instead of waiting 10 seconds and being killed with SIGKILL.
+- Changed: the scripts in `Dockerfiles/<os>/scripts/` are now the upstream [nginx/docker-nginx](https://github.com/nginx/docker-nginx) scripts of the same Nginx version (the only change: `docker-entrypoint.sh` replaces the final upstream line `exec "$@"` with `exec supervisord`). `*.envsh` files in `/docker-entrypoint.d/` are now sourced.
+- Changed: Alpine images now use `STOPSIGNAL SIGQUIT`, the same as the Debian images and the upstream nginx image (was `SIGTERM`).
+- Removed: the Alpine iconv workaround (`ENV LD_PRELOAD /usr/lib/preloadable_libiconv.so php` and `gnu-libiconv` from Alpine edge). The official php image has been built against GNU libiconv since 2022-03 ([docker-library/php#1264](https://github.com/docker-library/php/pull/1264)), and the preloaded library no longer exists in Alpine 3.24.
+
 ## 2026-10-22
 
 - Added Nginx: `1.31.7`
