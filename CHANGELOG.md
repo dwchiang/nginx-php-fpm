@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## 2026-12-18
+
+- Added PHP: `8.6.1`, `8.5.14`, `8.4.29`, `8.3.38`, `8.2.37` (the PHP security releases of 2026-12-17; the PHP security team rated the highest severity CRITICAL)
+- Added Nginx: `1.31.11` (includes six nginx security fixes: CVE-2026-137663, CVE-2026-141128, CVE-2026-141132 (`underscores_in_headers` while proxying to FastCGI, SCGI or uwsgi), CVE-2026-141133, CVE-2026-141135, CVE-2026-141138)
+- Changed: every kept PHP patch version (the latest 3 per PHP minor) is rebuilt on Nginx `1.31.11`
+- Note: PHP `8.2` reaches the end of its security support on 2026-12-31
+
 ## 2026-11-29
 
 - Added Nginx: `1.31.10` (includes the nginx security fix for CVE-2026-132779: with the `ssl_early_data` directive a client might cause excessive CPU usage)
