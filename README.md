@@ -8,7 +8,7 @@ A Docker image (Dockerfile) that merged nginx & php-fpm into one bite on Debian/
 - Amazon ECS/EKS, 
 - amd64/arm64 (e.g. AWS Graviton). 
 
-Brought to you by Ernest Chiang (an [AWS Community Hero](https://www.ernestchiang.com/en/about/)), and Irvine Chang.
+Brought to you by Ernest Chiang (an [AWS Community Hero](https://www.ernestchiang.com/en/about/)), and Irvine Chang (Infrastructure Professional at [Kyklosify](https://www.kyklosify.com)).
 
 ---
 
